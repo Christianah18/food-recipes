@@ -1,0 +1,177 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+header nav{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  background: #fff;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  z-index: 1000;
+}
+header nav .logo h2{
+  font-size: 35px;
+  font-weight: 900;
+  cursor: pointer;
+}
+header nav ul{
+  list-style: none;
+}
+header nav ul li{
+  display: inline-block;
+  margin: 0 25px;
+}
+header nav ul li a{
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 18px;
+  transition: 0.1s;
+}
+header nav ul li a::after{
+  content: '';
+  width: 0;
+  height: 2px;
+  background: rgb(243, 181, 66);
+  display: block;
+  transition: 0.2s linear;
+}
+header nav ul li a:hover::after{
+  width: 100%;
+
+}
+header nav ul li a:hover{
+  color: rgb(243, 181, 66);
+}
+header nav .menu i{
+  font-size: 19px;
+  color: #000;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: 0.5s;
+}
+header nav .menu i:hover{
+  color: rgb(243, 181, 66);
+}
+.recipe-grid{
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.footer{
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+}
+.footer-section{
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  max-width: 1200px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-logo h1{
+  color: #fff;
+  font-weight: 600;
+}
+.footer-navigation h3{
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+.footer-navigation ul{
+  list-style: none;
+  /* padding: 0; */
+}
+.footer-navigation ul li{
+  margin: 8px 0;
+}
+.footer-navigation ul li a{
+  text-decoration: none;
+  color: #bbb;
+}
+.footer-navigation ul li a:hover{
+  color:  rgb(243, 181, 66);
+}
+.footer-media h3{
+  margin-bottom: 10px;
+}
+.footer-icon a{
+  color: #fff;
+  margin-right: 15px;
+  font-size: 20px;
+}
+.footer-icon a:hover{
+  color:  rgb(243, 181, 66);
+}
+.footer-tags{
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  font-size: 14px;
+}
+.footer-tags a{
+  color: rgb(243, 181, 66);
+  text-decoration: none;
+}
+
+@media screen and (max-width: 768px){
+  header nav{
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+  header nav .logo h2{
+    font-size: 20px;
+    text-align: left;
+  }
+  header nav ul{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #fff;
+    margin-top: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 00px 2px 5px;
+  }
+  header nav ul.show{
+    display: flex;
+  }
+  header nav ul li{
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+  header nav .menu{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  header nav .menu ::before{
+    content: '🟰';
+    font-size: 22px;
+    margin-right: auto;
+    cursor: pointer;
+  }
+  .container{
+    height: auto;
+    padding: 20px 0px;
+  }
+  .footer-section{
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-icon{
+    justify-content: center;
+    width: 100px;
+    
+  }
+}

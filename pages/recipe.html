@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./recipe.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+        integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+        
+        <title>Recipe Page</title>
+
+        <style>
+        .name{
+            font-size: 30px;
+            text-align: center;
+            font-weight: bolder;
+            font-family: cursive;
+        }
+        #allRecipe{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .eachRecipes{
+            width: 23%;
+            text-align: center;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+            padding: 20px;
+            margin-bottom: 30px;
+            position: relative;
+            font-size: larger;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .eachRecipes img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .eachRecipes button{
+            background-color: #9d6db6;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            
+        }
+        .eachRecipes button:hover{
+            background-color: #5b3dc7;
+            cursor: pointer;
+        }
+
+    @media screen and (max-width: 768px){
+        .eachRecipes {
+        width: 100%;
+        }
+        .name{
+            font-size: 16px;
+        }
+        .nav-link{
+            display: none;
+            background: none;
+            color: white;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        /* .menu{
+            width: 100%;
+        } */
+    }
+
+    </style>
+</head>
+
+<body>
+    <header class="head">
+        <nav>
+            <div class="logo">
+                <h2>Food Searcher</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li class="navs"><a href="../index.html">Home</a></li>
+                <li class="navs"><a href="../pages/about.html">About</a></li>
+                <li class="navs"><a href="./recipe.html">Recipe</a></li>
+                <li class="navs"><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+
+            <div class="menu">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <div id="allRecipe" class="recipe-grid"></div>
+
+    <footer class="footer">
+        <div class="footer-section">
+            <div class="footer-logo">
+                <h1>Food Searcher</h1>
+            </div>
+
+            <div class="footer-navigation">
+                <h3>navigation</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../pages/about.html">About Us</a></li>
+                    <li><a href="./recipe.html">Recipes</a></li>
+                    <li><a href="../pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-navigation">
+                <h3>collerboration</h3>
+                <ul>
+                    <li><a href="#">Explore careers</a></li>
+                    <li><a href="#">Become a rider</a></li>
+                    <li><a href="#">Feed your team</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-media">
+                <h3>Follow Us On</h3>
+                <div class="footer-icon">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-tags">
+            <p>@ 2025 FoodSearcher | <a href="#">Privacy Policy</a></p>
+
+        </div>
+
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
