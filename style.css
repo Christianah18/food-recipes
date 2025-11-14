@@ -238,8 +238,8 @@ footer {
     padding: 0 20px;
   }
 
-  .nav-links {
-    display: none;
+  .nav-links li a{
+    font-size: 8px;
   }
 }
 

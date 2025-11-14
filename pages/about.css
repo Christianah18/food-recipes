@@ -275,9 +275,8 @@ header nav .menu i:hover{
   .logo h2 {
     font-size: 1.4rem;
   }
-
-  .nav-links {
-    display: none;
+  .nav-links li a{
+    font-size: 8px;
   }
 
   .menu {

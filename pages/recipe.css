@@ -98,7 +98,7 @@ header nav .menu i:hover{
   font-weight: 600;
 }
 .footer-navigation h3{
-  color: #fff;
+  color: #ffb703;
   margin-bottom: 10px;
   font-size: 18px;
 }
@@ -117,6 +117,7 @@ header nav .menu i:hover{
 }
 .footer-media h3{
   margin-bottom: 10px;
+  color: #ffb703;
 }
 .footer-icon a{
   color: #fff;
@@ -195,8 +196,8 @@ header nav .menu i:hover{
     font-size: 1.4rem;
   }
 
-  .nav-links {
-    display: none;
+  .nav-links li a{
+    font-size: 8px;
   }
 
   .menu {
